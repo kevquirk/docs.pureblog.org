@@ -57,7 +57,8 @@
             { "label": "Create a blog archive",       "slug": "how-to-create-a-blog-archive" },
             { "label": "Secure with IP filtering",    "slug": "quick-tip-secure-your-cms-with-ip-filtering" },
             { "label": "Add emojis to notice boxes",  "slug": "quick-tip-add-emojis-to-your-notice-boxes" },
-            { "label": "Add a custom font",           "slug": "quick-tip-add-a-custom-font-to-your-site" }
+            { "label": "Add a custom font",           "slug": "quick-tip-add-a-custom-font-to-your-site" },
+            { "label": "Contributing translations",   "slug": "contributing-translations" }
         ]
     },
     {
