@@ -6,6 +6,12 @@ layout: doc.njk
 tags: docs
 permalink: /changelog/
 ---
+## Unreleased
+
+### Changed
+- Updated French (`fr.php`) translations for API settings, standardised pagination arrows, and fixed minor typos/punctuation. Thanks to [@nfriedli](https://github.com/nfriedli) for [PR #114](https://github.com/kevquirk/pureblog/pull/114).
+- Updated Traditional Chinese (`zh_TW.php`) translations for theme settings. Thanks to [@aztich](https://github.com/aztich) for [PR #115](https://github.com/kevquirk/pureblog/pull/115).
+
 ## 3.9.5 - 27 November 2026
 
 ### Changed
