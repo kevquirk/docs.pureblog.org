@@ -6,11 +6,19 @@ layout: doc.njk
 tags: docs
 permalink: /changelog/
 ---
-## Unreleased
+## 3.9.6 - 13 December 2026
 
 ### Changed
 - Updated French (`fr.php`) translations for API settings, standardised pagination arrows, and fixed minor typos/punctuation. Thanks to [@nfriedli](https://github.com/nfriedli) for [PR #114](https://github.com/kevquirk/pureblog/pull/114).
 - Updated Traditional Chinese (`zh_TW.php`) translations for theme settings. Thanks to [@aztich](https://github.com/aztich) for [PR #115](https://github.com/kevquirk/pureblog/pull/115).
+
+### Fixed
+Thanks to [Zjawa](https://zjawa.info) for reporting the following issues:
+- Prevented anonymous public page and post views (`page.php`, `post.php`) from starting an admin session and issuing session cookies when no session or remember-me cookie is present.
+- Normalised page cache keys in `index.php` to only vary on `?page=` (2 or higher) and returned HTTP 404 for unknown `/tag/` slugs so arbitrary query strings and non-existent tags cannot fill the page cache.
+- Updated `og-image.php` to return HTTP 404 for invalid `type` parameters, overly long slugs, or slugs that do not match an existing post or page.
+- Added exclusive file locking around `login-failures.json` updates in `record_login_failure()` and rotated remember-me tokens on use in `maybe_restore_admin_from_cookie()`.
+- Added a `data/.installed` marker (written on config save) and a post-existence check to `setup.php` so the installer returns HTTP 403 if `config/config.php` goes missing on an already installed site.
 
 ## 3.9.5 - 27 November 2026
 
