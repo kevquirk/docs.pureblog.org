@@ -6,6 +6,11 @@ layout: doc.njk
 tags: docs
 permalink: /changelog/
 ---
+## Unreleased
+
+### Fixed
+- Added `get_client_ip()` in `includes/lib/auth.php` and updated `admin/index.php` so `CF-Connecting-IP` is used for login failure tracking when `REMOTE_ADDR` belongs to Cloudflare's published edge proxy ranges, preventing shared Cloudflare edge IPs from locking out other users. Thanks to [Zjawa](https://zjawa.info) for reporting.
+
 ## 3.9.6 - 13 December 2026
 
 ### Changed
