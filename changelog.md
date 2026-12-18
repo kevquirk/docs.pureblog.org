@@ -8,6 +8,9 @@ permalink: /changelog/
 ---
 ## Unreleased
 
+### Changed
+- Updated Romanian (`ro.php`) translations. Thanks to [@ThinkRoot99](https://github.com/ThinkRoot99) for [PR #116](https://github.com/kevquirk/pureblog/pull/116).
+
 ### Fixed
 - Added `get_client_ip()` in `includes/lib/auth.php` and updated `admin/index.php` so `CF-Connecting-IP` is used for login failure tracking when `REMOTE_ADDR` belongs to Cloudflare's published edge proxy ranges, preventing shared Cloudflare edge IPs from locking out other users. Thanks to [Zjawa](https://zjawa.info) for reporting.
 
