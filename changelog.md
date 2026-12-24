@@ -10,9 +10,12 @@ permalink: /changelog/
 
 ### Changed
 - Updated Romanian (`ro.php`) translations. Thanks to [@ThinkRoot99](https://github.com/ThinkRoot99) for [PR #116](https://github.com/kevquirk/pureblog/pull/116).
+- Updated French (`fr.php`) translations for upload errors, tag controls, Pure Comments autoload, site backup, and update settings. Thanks to [@nfriedli](https://github.com/nfriedli) for [PR #120](https://github.com/kevquirk/pureblog/pull/120).
 
 ### Fixed
 - Added `get_client_ip()` in `includes/lib/auth.php` and updated `admin/index.php` so `CF-Connecting-IP` is used for login failure tracking when `REMOTE_ADDR` belongs to Cloudflare's published edge proxy ranges, preventing shared Cloudflare edge IPs from locking out other users. Thanks to [Zjawa](https://zjawa.info) for reporting.
+- Updated `cache_write()` in `includes/lib/cache.php` to write to a temporary file and atomically rename it, preventing concurrent readers from receiving empty or truncated cached responses. Thanks to [@wujekhejter](https://github.com/wujekhejter) for reporting [issue #118](https://github.com/kevquirk/pureblog/issues/118).
+- Updated `404.php` to load the header via `find_include('header')` so custom `content/includes/header.php` overrides apply to 404 pages. Thanks to [@wujekhejter](https://github.com/wujekhejter) for reporting [issue #119](https://github.com/kevquirk/pureblog/issues/119).
 
 ## 3.9.6 - 13 December 2026
 
