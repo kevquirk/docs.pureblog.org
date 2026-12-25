@@ -6,12 +6,16 @@ layout: doc.njk
 tags: docs
 permalink: /changelog/
 ---
+## Unreleased
+
+### Changed
+- Completed and refined the Polish (`pl.php`) translation, adding all missing keys and fixing existing translations. Thanks to [@wujekhejter](https://github.com/wujekhejter) for [issue #121](https://github.com/kevquirk/pureblog/issues/121).
+
 ## 3.9.7 - 24 December 2026
 
 ### Changed
 - Updated Romanian (`ro.php`) translations. Thanks to [@ThinkRoot99](https://github.com/ThinkRoot99) for [PR #116](https://github.com/kevquirk/pureblog/pull/116).
 - Updated French (`fr.php`) translations for upload errors, tag controls, Pure Comments autoload, site backup, and update settings. Thanks to [@nfriedli](https://github.com/nfriedli) for [PR #120](https://github.com/kevquirk/pureblog/pull/120).
-- Completed and refined the Polish (`pl.php`) translation, adding all missing keys and fixing existing translations. Thanks to [@wujekhejter](https://github.com/wujekhejter) for [issue #121](https://github.com/kevquirk/pureblog/issues/121).
 
 ### Fixed
 - Added `get_client_ip()` in `includes/lib/auth.php` and updated `admin/index.php` so `CF-Connecting-IP` is used for login failure tracking when `REMOTE_ADDR` belongs to Cloudflare's published edge proxy ranges, preventing shared Cloudflare edge IPs from locking out other users. Thanks to [Zjawa](https://zjawa.info) for reporting.
